@@ -1,0 +1,5 @@
+{:linters {:unresolved-symbol {:exclude [(malli.core/=>)]},
+           :type-mismatch {:namespaces {core {myfn {:arities {1 {:args [{:op :keys, :req {:name :string}}],
+                                                                 :ret :string}}}},
+                                        andre {myfn {:arities {1 {:args [{:op :keys, :req {:name :string}}],
+                                                                  :ret :string}}}}}}}}
